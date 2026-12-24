@@ -100,9 +100,10 @@ export const TEXT = {
     allowNotices: 'اسمح بالإشعارات', noticesBlocked: 'الإشعارات ممنوعة لحكايتي. اسمح فيها من إعدادات المتصفح. على الآيفون لازم تنزّل التطبيق أول.',
     inApp: 'إنت فاتح حكايتي من جوّا تطبيق ثاني. افتحها بمتصفح هاتفك (من قائمة الثلاث نقاط) قبل ما تكتب، عشان يضل دفترك محفوظ.',
     online: {
-      status: { saving: 'عم ينحفظ', saved: 'محفوظ على جهازك', offline: 'مش محفوظ: ما في مساحة بالمتصفح. نزّل نسخة من الإعدادات' },
+      status: { saving: 'عم ينحفظ', saved: 'محفوظ', offline: 'مش محفوظ: ما في مساحة بالمتصفح. نزّل نسخة من الإعدادات' },
       failed: 'المتصفح مانع الحفظ، فما قدرنا نفتح دفترك. اطلع من وضع التصفح الخاص وجرّب مرة ثانية.',
       damaged: 'الدفتر المحفوظ بهالمتصفح تالف. امسح بيانات هالموقع من إعدادات المتصفح، وبعدها رجّع آخر نسخة نزّلتها.',
+      reminderSent: 'بعتنا إشعار تجربة. إذا ما شفته، تأكد إن جهازك مش على وضع عدم الإزعاج.',
       reminderHelp: 'إشعار بمهام اليوم والمراجعة الشهرية. بيوصلك طول ما حكايتي مفتوحة على جهازك.',
       copyHelp: 'دفترك إلك وحدك: محفوظ بهالمتصفح على جهازك، وما بينبعت لأي مكان. إذا مسحت بيانات المتصفح بيروح، فنزّل نسخة كل فترة. وبتقدر ترجّع النسخة على جهاز ثاني.',
     },
@@ -181,9 +182,10 @@ export const TEXT = {
     allowNotices: 'Allow notifications', noticesBlocked: 'Notifications are blocked for My Story. Allow them in the browser’s settings. On iPhone, install the app first.',
     inApp: 'You opened My Story inside another app. Open it in your phone’s browser (from the three-dot menu) before you write, so that your notebook stays saved.',
     online: {
-      status: { saving: 'Saving', saved: 'Saved on your device', offline: 'Not saved: the browser is out of space. Download a copy from Settings' },
+      status: { saving: 'Saving', saved: 'Saved', offline: 'Not saved: the browser is out of space. Download a copy from Settings' },
       failed: 'The browser is blocking storage, so your notebook could not be opened. Leave private browsing and try again.',
       damaged: 'The notebook saved in this browser is damaged. Clear this site’s data in the browser’s settings, then restore the last copy you downloaded.',
+      reminderSent: 'Test notification sent. If you didn’t see it, check that your device is not on Do not disturb.',
       reminderHelp: 'A notification with today’s tasks and the monthly review. It reaches you as long as My Story is open on your device.',
       copyHelp: 'Your notebook is yours alone: it is saved in this browser on your device and is never sent anywhere. Clearing the browser’s data deletes it, so download a copy now and then. You can restore the copy on another device.',
     },

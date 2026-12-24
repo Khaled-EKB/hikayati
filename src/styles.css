@@ -407,3 +407,23 @@ dialog > .form + .form { margin-block-start: 22px; padding-block-start: 14px; bo
   .pen .plan .quiet { grid-area: 2 / 1; justify-self: start; }
   .pen .plan input[type='time'] { inline-size: 132px; }
 }
+
+/* ---------- small screens: nothing may leave the page ---------- */
+:root { scroll-padding-block-end: 180px; } /* the pen stays at the bottom; what is focused must not hide under it */
+:root:has(.plan) { scroll-padding-block-end: 270px; }
+dialog { max-block-size: calc(100dvh - 32px); }
+.goal-title h2 { min-inline-size: 0; overflow-wrap: anywhere; }
+.goal-title p { flex: none; }
+.slip.late .link { padding-block: 4px; }
+@media (max-width: 720px) {
+  .mark { max-inline-size: none; }
+  .status.offline { font-size: 0.86rem; }
+}
+@media (max-width: 380px) {
+  .top { column-gap: 6px; }
+  .top-end { gap: 0; }
+  .tab { padding-inline: 4px; font-size: 0.95rem; }
+}
+@media (max-width: 340px) { .top nav { gap: 2px; } .tab { font-size: 0.88rem; } }
+@media (max-width: 340px) { :root[dir='ltr'] .wordmark { font-size: 1.7rem; } }
+@media (max-height: 480px) and (orientation: landscape) { .sheet > .pen { position: static; } :root, :root:has(.plan) { scroll-padding-block-end: 0; } } /* a phone on its side has no room for a fixed pen */

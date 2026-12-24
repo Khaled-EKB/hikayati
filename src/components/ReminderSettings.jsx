@@ -32,7 +32,7 @@ export default function ReminderSettings({ state, update }) {
           {['none', 0, 5, 10, 30, 60].map((v) => <option key={v} value={v}>{t.leads[v]}</option>)}
         </select>
       </label>
-      <p role="status" className={test === 'failed' ? 'error' : undefined}>{test === 'sent' && !online ? t.reminderSent : test === 'failed' ? (online ? t.noticesBlocked : t.reminderFailed) : ''}</p>
+      <p role="status" className={test === 'failed' ? 'error' : undefined}>{test === 'sent' ? t.reminderSent : test === 'failed' ? (online ? t.noticesBlocked : t.reminderFailed) : ''}</p>
     </div>
   )
 }
