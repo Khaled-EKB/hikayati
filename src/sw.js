@@ -1,7 +1,8 @@
 // Lets the public version open without internet. The build fills in FILES and VERSION.
 const VERSION = '__VERSION__', FILES = __FILES__
 
-self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES))))
+// no-cache: an older page kept by the browser must not be stored beside the new files.
+self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((file) => new Request(file, { cache: 'no-cache' }))))))
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
 ))
